@@ -21,7 +21,7 @@ Think of `tsconfig.json` as a **shared rulebook** for both the LSP and the CLI. 
 function greetUser(name: string): string {
   return "Hello, " + name;
 }
-console.log(greetUser("Rahim"));
+console.log(greetUser("Imtiaz"));
 ```
 
 **2.Rulebook (`tsconfig.json`):**
@@ -42,10 +42,10 @@ console.log(greetUser("Rahim"));
 function greetUser(name) {
   return "Hello, " + name;
 }
-console.log(greetUser("Rahim"));
+console.log(greetUser("Imtiaz"));
 ```
 
-Here, `tsc` checks that `"Rahim"` is a `string`, removes `: string`, and saves the runnable JavaScript inside the `dist` folder.
+Here, `tsc` checks that `"Imtiaz"` is a `string`, removes `: string`, and saves the runnable JavaScript inside the `dist` folder.
 
 ## Conclusion
 
