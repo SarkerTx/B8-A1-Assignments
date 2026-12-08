@@ -15,7 +15,7 @@ If you look at the diagram above, writing a `.ts` file sets off two simple steps
 
 Think of `tsconfig.json` as a **shared rulebook** for both the LSP and the CLI. It tells TypeScript which files to check, how strict to be, and where to save the final JavaScript files.
 
-**1. Your TypeScript Code (`index.ts`):**
+**1.TypeScript Code (`index.ts`):**
 
 ```typescript
 function greetUser(name: string): string {
@@ -24,7 +24,7 @@ function greetUser(name: string): string {
 console.log(greetUser("Rahim"));
 ```
 
-**2. Your Rulebook (`tsconfig.json`):**
+**2.Rulebook (`tsconfig.json`):**
 
 ```json
 {
